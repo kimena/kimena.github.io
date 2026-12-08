@@ -24,10 +24,10 @@ repository               : "kimena/kimena.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
+  name             : "Noah Kime"
+  pronouns         : # example: "she/her"
+  bio              : "Researcher with focus on Pulmonary Hypertension and past work in Cardiac Arrest, Cystic Fibrosis, and HIV. Mediocre bouldering enthusiast (V8) and out of practice musician (saxophone, piano, and guitar)"
+  location         : "Snohomish, WA"
   employer         : "University of Washington"
   uri              : # URL
   email            : "noahk3@uw.edu" 
